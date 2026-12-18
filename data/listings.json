@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T10:29:40.582170+00:00",
+ "actualizado": "2026-12-18T16:26:36.551392+00:00",
  "listings": [
   {
    "id": "autoscout24:a6fbadb2-8600-4b77-ab0c-9831438dca04",
@@ -18,7 +18,7 @@
    "provincia": "Asturias",
    "marca": "Suzuki",
    "modelo": "Samurai",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -38,7 +38,7 @@
    "provincia": "Asturias",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-18T09:31:23.253593+00:00"
   },
   {
@@ -238,7 +238,7 @@
    "provincia": "Asturias",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
   },
   {
@@ -258,7 +258,7 @@
    "provincia": "Asturias",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -1157,7 +1157,7 @@
    "provincia": "León",
    "marca": "Nissan",
    "modelo": "Navara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -1177,7 +1177,7 @@
    "provincia": "León",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-12T13:00:01.450981+00:00"
   },
   {
@@ -1237,7 +1237,7 @@
    "provincia": "León",
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T17:16:24.373399+00:00"
   },
   {
@@ -1996,7 +1996,7 @@
    "provincia": "Lugo",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-30T21:20:11.048677+00:00"
   },
   {
@@ -2536,7 +2536,7 @@
    "provincia": "Cantabria",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -2578,6 +2578,26 @@
    "modelo": "Otro",
    "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
+  },
+  {
+   "id": "autoscout24:21f5d607-1780-467e-b913-386ecc059fc2",
+   "fuente": "AutoScout24",
+   "titulo": "Isuzu D-Max Double Cab 4WD LSE Hardtop Leder LED 5 Jahre Garan",
+   "descripcion": "",
+   "precio": 61550.0,
+   "km": 1000,
+   "ciudad": "Stendal",
+   "dist_km": 165,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/21f5d607-1780-467e-b913-386ecc059fc2_d60f1785-5c18-476d-9fee-4d635d7478fc.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/isuzu-d-max-double-cab-4wd-lse-hardtop-leder-led-5-jahre-garan-diesel-blanco-cat_ma35mo18987-21f5d607-1780-467e-b913-386ecc059fc2",
+   "anio": 2026,
+   "cv": 163,
+   "fecha_pub": null,
+   "provincia": "Cantabria",
+   "marca": "Isuzu",
+   "modelo": "D-Max",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:9jdwomg2vl6k",
@@ -2758,6 +2778,26 @@
    "modelo": "Terrano",
    "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
    "primera_vez": "2026-11-16T19:50:58.538587+00:00"
+  },
+  {
+   "id": "autoscout24:4b2e7361-7bf8-4eaf-901f-7e9969f29d6b",
+   "fuente": "AutoScout24",
+   "titulo": "Daihatsu Feroza Feroza 1.6i DX resin-top full-time",
+   "descripcion": "",
+   "precio": 3500.0,
+   "km": 181000,
+   "ciudad": "Monfalcone - Gorizia - GO",
+   "dist_km": 185,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/4b2e7361-7bf8-4eaf-901f-7e9969f29d6b_d190734c-6296-4c63-9de1-c9d7a6fcf976.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/daihatsu-feroza-feroza-1-6i-dx-resin-top-full-time-gasolina-plateado-cat_ma23mo1721-4b2e7361-7bf8-4eaf-901f-7e9969f29d6b",
+   "anio": 1991,
+   "cv": 95,
+   "fecha_pub": null,
+   "provincia": "Palencia",
+   "marca": "Daihatsu",
+   "modelo": "Feroza",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:mzn30y4y27jn",
@@ -2996,7 +3036,7 @@
    "provincia": "Ourense",
    "marca": "Mitsubishi",
    "modelo": "L200",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -3016,7 +3056,7 @@
    "provincia": "Ourense",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-23T22:47:02.412817+00:00"
   },
   {
@@ -3076,7 +3116,7 @@
    "provincia": "Ourense",
    "marca": "Land Rover",
    "modelo": "Freelander",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -3796,7 +3836,7 @@
    "provincia": "Zamora",
    "marca": "Lada",
    "modelo": "Niva",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-03T09:40:03.092710+00:00"
   },
   {
@@ -4056,7 +4096,7 @@
    "provincia": "Burgos",
    "marca": "Toyota",
    "modelo": "Land Cruiser",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T20:51:43.802933+00:00"
   },
   {
@@ -4336,7 +4376,7 @@
    "provincia": "Valladolid",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-07T22:47:54.644450+00:00"
   },
   {
@@ -5136,7 +5176,7 @@
    "provincia": "Bizkaia",
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -6220,6 +6260,26 @@
    "primera_vez": "2026-12-14T17:16:24.373399+00:00"
   },
   {
+   "id": "autoscout24:c4f70e72-8dba-4c14-a04c-04283d30ad04",
+   "fuente": "AutoScout24",
+   "titulo": "Isuzu D-Max 2.2l SpaceCab*LS*AWD*DAB+*Klima*PTC*",
+   "descripcion": "",
+   "precio": 41890.0,
+   "km": 15,
+   "ciudad": "Dippoldiswalde",
+   "dist_km": 264,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/c4f70e72-8dba-4c14-a04c-04283d30ad04_85df200e-cede-411b-a150-8e16fb5de347.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/isuzu-d-max-2-2l-spacecab-ls-awd-dab+-klima-ptc-diesel-gris-cat_ma35mo18987-c4f70e72-8dba-4c14-a04c-04283d30ad04",
+   "anio": null,
+   "cv": 163,
+   "fecha_pub": null,
+   "provincia": "Álava",
+   "marca": "Isuzu",
+   "modelo": "D-Max",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
    "id": "wallapop:wzyr2kp32565",
    "fuente": "Wallapop",
    "titulo": "Santana 300 2009",
@@ -6996,7 +7056,7 @@
    "provincia": "La Rioja",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-26T21:46:18.590678+00:00"
   },
   {
@@ -7116,7 +7176,7 @@
    "provincia": "La Rioja",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -7576,7 +7636,7 @@
    "provincia": "Gipuzkoa",
    "marca": "Nissan",
    "modelo": "Navara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -7596,7 +7656,7 @@
    "provincia": "Gipuzkoa",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -7616,7 +7676,7 @@
    "provincia": "Gipuzkoa",
    "marca": "Mitsubishi",
    "modelo": "Montero",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T17:16:24.373399+00:00"
   },
   {
@@ -8036,7 +8096,7 @@
    "provincia": "Soria",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -8056,7 +8116,7 @@
    "provincia": "Soria",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-26T12:52:37.285907+00:00"
   },
   {
@@ -8076,7 +8136,7 @@
    "provincia": "Soria",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-02T18:36:40.426789+00:00"
   },
   {
@@ -9176,7 +9236,7 @@
    "provincia": "Navarra",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -9196,7 +9256,7 @@
    "provincia": "Navarra",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -9216,7 +9276,7 @@
    "provincia": "Navarra",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -9236,7 +9296,7 @@
    "provincia": "Navarra",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -9256,7 +9316,7 @@
    "provincia": "Navarra",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -9276,7 +9336,7 @@
    "provincia": "Navarra",
    "marca": "Nissan",
    "modelo": "Terrano",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -9296,7 +9356,7 @@
    "provincia": "Navarra",
    "marca": "Nissan",
    "modelo": "Terrano",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -9316,7 +9376,7 @@
    "provincia": "Navarra",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-22T13:17:06.935546+00:00"
   },
   {
@@ -9336,7 +9396,7 @@
    "provincia": "Navarra",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-25T21:00:26.881259+00:00"
   },
   {
@@ -9356,7 +9416,7 @@
    "provincia": "Navarra",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-02T18:36:40.426789+00:00"
   },
   {
@@ -9376,7 +9436,7 @@
    "provincia": "Navarra",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-02T18:36:40.426789+00:00"
   },
   {
@@ -9416,7 +9476,7 @@
    "provincia": "Navarra",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-18T18:22:42.584082+00:00"
   },
   {
@@ -9436,7 +9496,7 @@
    "provincia": "Navarra",
    "marca": "Mitsubishi",
    "modelo": "Montero",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-26T21:46:18.590678+00:00"
   },
   {
@@ -9476,7 +9536,7 @@
    "provincia": "Navarra",
    "marca": "Nissan",
    "modelo": "Terrano",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-30T21:20:11.048677+00:00"
   },
   {
@@ -9496,7 +9556,7 @@
    "provincia": "Navarra",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-30T21:20:11.048677+00:00"
   },
   {
@@ -9516,7 +9576,7 @@
    "provincia": "Navarra",
    "marca": "Mitsubishi",
    "modelo": "Montero",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-30T21:20:11.048677+00:00"
   },
   {
@@ -9536,7 +9596,7 @@
    "provincia": "Navarra",
    "marca": "Mitsubishi",
    "modelo": "Montero",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-30T21:20:11.048677+00:00"
   },
   {
@@ -9556,7 +9616,7 @@
    "provincia": "Navarra",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-02T07:56:23.528845+00:00"
   },
   {
@@ -9596,7 +9656,7 @@
    "provincia": "Navarra",
    "marca": "Jeep",
    "modelo": "Grand Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-04T07:00:17.198688+00:00"
   },
   {
@@ -9656,7 +9716,7 @@
    "provincia": "Navarra",
    "marca": "Mitsubishi",
    "modelo": "Montero",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-07T22:47:54.644450+00:00"
   },
   {
@@ -11815,7 +11875,7 @@
    "provincia": "Madrid",
    "marca": "Toyota",
    "modelo": "Hilux",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -11835,7 +11895,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Freelander",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -11855,7 +11915,7 @@
    "provincia": "Madrid",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-26T18:55:34.014708+00:00"
   },
   {
@@ -11875,7 +11935,7 @@
    "provincia": "Madrid",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-02T18:36:40.426789+00:00"
   },
   {
@@ -11895,7 +11955,7 @@
    "provincia": "Madrid",
    "marca": "Suzuki",
    "modelo": "Samurai",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-06T16:59:51.956561+00:00"
   },
   {
@@ -11955,7 +12015,7 @@
    "provincia": "Madrid",
    "marca": "Mitsubishi",
    "modelo": "L200",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-19T16:54:12.983921+00:00"
   },
   {
@@ -11975,7 +12035,7 @@
    "provincia": "Madrid",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-19T16:54:12.983921+00:00"
   },
   {
@@ -11995,7 +12055,7 @@
    "provincia": "Madrid",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-19T16:54:12.983921+00:00"
   },
   {
@@ -12015,7 +12075,7 @@
    "provincia": "Madrid",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-20T20:50:16.010695+00:00"
   },
   {
@@ -12035,7 +12095,7 @@
    "provincia": "Madrid",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-25T20:39:46.126908+00:00"
   },
   {
@@ -12135,7 +12195,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-30T21:20:11.048677+00:00"
   },
   {
@@ -12175,7 +12235,7 @@
    "provincia": "Madrid",
    "marca": "Jeep",
    "modelo": "Grand Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-01T10:00:58.418329+00:00"
   },
   {
@@ -12215,7 +12275,7 @@
    "provincia": "Madrid",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-02T07:56:23.528845+00:00"
   },
   {
@@ -12295,7 +12355,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-03T09:40:03.092710+00:00"
   },
   {
@@ -12615,7 +12675,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-04T22:51:26.224165+00:00"
   },
   {
@@ -12695,7 +12755,7 @@
    "provincia": "Madrid",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-05T12:50:47.350288+00:00"
   },
   {
@@ -12755,7 +12815,7 @@
    "provincia": "Madrid",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-06T10:16:28.578652+00:00"
   },
   {
@@ -12975,7 +13035,7 @@
    "provincia": "Madrid",
    "marca": "Jeep",
    "modelo": "Grand Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-11T00:42:50.482943+00:00"
   },
   {
@@ -13095,7 +13155,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-11T00:42:50.482943+00:00"
   },
   {
@@ -13255,7 +13315,7 @@
    "provincia": "Madrid",
    "marca": "Jeep",
    "modelo": "Grand Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-12T07:56:07.072914+00:00"
   },
   {
@@ -13335,7 +13395,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T17:16:24.373399+00:00"
   },
   {
@@ -13355,7 +13415,7 @@
    "provincia": "Madrid",
    "marca": "Mitsubishi",
    "modelo": "Montero",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T17:16:24.373399+00:00"
   },
   {
@@ -13435,7 +13495,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-15T13:23:03.645759+00:00"
   },
   {
@@ -13455,7 +13515,7 @@
    "provincia": "Madrid",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-15T13:23:03.645759+00:00"
   },
   {
@@ -13555,7 +13615,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
   },
   {
@@ -13635,7 +13695,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -13655,7 +13715,7 @@
    "provincia": "Madrid",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -13695,7 +13755,7 @@
    "provincia": "Madrid",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T23:33:25.913580+00:00"
   },
   {
@@ -13715,7 +13775,7 @@
    "provincia": "Madrid",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T03:31:15.022114+00:00"
   },
   {
@@ -13735,7 +13795,7 @@
    "provincia": "Madrid",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T10:30:53.661542+00:00"
   },
   {
@@ -13815,7 +13875,7 @@
    "provincia": "Madrid",
    "marca": "Toyota",
    "modelo": "Land Cruiser",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -13835,7 +13895,7 @@
    "provincia": "Madrid",
    "marca": "Toyota",
    "modelo": "Land Cruiser",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -13875,7 +13935,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -13895,7 +13955,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -13915,7 +13975,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -13935,7 +13995,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -13955,7 +14015,7 @@
    "provincia": "Madrid",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -13975,7 +14035,7 @@
    "provincia": "Madrid",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -13995,7 +14055,7 @@
    "provincia": "Madrid",
    "marca": "Toyota",
    "modelo": "Land Cruiser",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T20:51:43.802933+00:00"
   },
   {
@@ -14015,7 +14075,7 @@
    "provincia": "Madrid",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T20:51:43.802933+00:00"
   },
   {
@@ -14035,7 +14095,7 @@
    "provincia": "Madrid",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T20:51:43.802933+00:00"
   },
   {
@@ -14137,6 +14197,126 @@
    "modelo": "Wrangler",
    "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
+  },
+  {
+   "id": "autoscout24:28ebc694-921a-4d8f-a193-4400f6737e38",
+   "fuente": "AutoScout24",
+   "titulo": "Jeep Grand Cherokee 2.0 PHEV 4xe Summit Reserve 280KW",
+   "descripcion": "",
+   "precio": 60900.0,
+   "km": 20598,
+   "ciudad": "Madrid",
+   "dist_km": 372,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/28ebc694-921a-4d8f-a193-4400f6737e38_21bc68bc-142e-467f-8701-e5b3303c1ddb.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/jeep-grand-cherokee-2-0-phev-4xe-summit-reserve-280kw-electro-gasolina-blanco-cat_ma38mo1806-28ebc694-921a-4d8f-a193-4400f6737e38",
+   "anio": 2026,
+   "cv": 381,
+   "fecha_pub": null,
+   "provincia": "Madrid",
+   "marca": "Jeep",
+   "modelo": "Grand Cherokee",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:25ad506e-d0b3-45ac-89af-4e55574db122",
+   "fuente": "AutoScout24",
+   "titulo": "Suzuki Vitara 1.6DDiS GLX 4WD",
+   "descripcion": "",
+   "precio": 13790.0,
+   "km": 83548,
+   "ciudad": "MADRID",
+   "dist_km": 372,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/25ad506e-d0b3-45ac-89af-4e55574db122_bf0fb625-f366-42f6-bfae-5704339372db.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/suzuki-vitara-1-6ddis-glx-4wd-diesel-gris-cat_ma68mo2037-25ad506e-d0b3-45ac-89af-4e55574db122",
+   "anio": 2016,
+   "cv": 120,
+   "fecha_pub": null,
+   "provincia": "Madrid",
+   "marca": "Suzuki",
+   "modelo": "Vitara",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:5a50a0b1-6d74-4495-abd3-8847a8cc58ec",
+   "fuente": "AutoScout24",
+   "titulo": "Suzuki Vitara 1.6 GLE",
+   "descripcion": "",
+   "precio": 12547.0,
+   "km": 144820,
+   "ciudad": "LAS ROZAS",
+   "dist_km": 372,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/5a50a0b1-6d74-4495-abd3-8847a8cc58ec_11136258-b5d9-4429-8341-ddff5ff80ff1.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/suzuki-vitara-1-6-gle-gasolina-rojo-cat_ma68mo2037-5a50a0b1-6d74-4495-abd3-8847a8cc58ec",
+   "anio": 2018,
+   "cv": 120,
+   "fecha_pub": null,
+   "provincia": "Madrid",
+   "marca": "Suzuki",
+   "modelo": "Vitara",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:5a86380f-1c3b-40d8-ad43-34e006c50cc9",
+   "fuente": "AutoScout24",
+   "titulo": "Land Rover Defender 110 3.0D l6 MHEV S AWD Aut. 250",
+   "descripcion": "",
+   "precio": 84420.0,
+   "km": 5,
+   "ciudad": "Móstoles",
+   "dist_km": 372,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/5a86380f-1c3b-40d8-ad43-34e006c50cc9_1b51eefc-10f5-4590-ac91-e71c05ab32ba.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/land-rover-defender-110-3-0d-l6-mhev-s-awd-aut-250-diesel-negro-cat_ma15641mo15794-5a86380f-1c3b-40d8-ad43-34e006c50cc9",
+   "anio": 2026,
+   "cv": 249,
+   "fecha_pub": null,
+   "provincia": "Madrid",
+   "marca": "Land Rover",
+   "modelo": "Defender",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:02ca3638-d725-4775-ae7f-04aedad1c4e6",
+   "fuente": "AutoScout24",
+   "titulo": "Land Rover Defender 110 3.0D l6 MHEV S AWD Aut. 250",
+   "descripcion": "",
+   "precio": 85410.0,
+   "km": null,
+   "ciudad": "MOSTOLES",
+   "dist_km": 372,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/02ca3638-d725-4775-ae7f-04aedad1c4e6_9fcb9440-7f43-4296-86c4-f774c90649fc.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/land-rover-defender-110-3-0d-l6-mhev-s-awd-aut-250-diesel-negro-cat_ma15641mo15794-02ca3638-d725-4775-ae7f-04aedad1c4e6",
+   "anio": null,
+   "cv": 249,
+   "fecha_pub": null,
+   "provincia": "Madrid",
+   "marca": "Land Rover",
+   "modelo": "Defender",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:561b6985-9a58-42b3-945f-9bcdcf7c0c1e",
+   "fuente": "AutoScout24",
+   "titulo": "Land Rover Discovery 3.0D I6 249 PS HSE AWD Auto",
+   "descripcion": "",
+   "precio": 30900.0,
+   "km": 187000,
+   "ciudad": "MEJORADA DEL CAMPO",
+   "dist_km": 372,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/561b6985-9a58-42b3-945f-9bcdcf7c0c1e_339c6b4f-1200-4fed-84ce-9085b11e5106.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/land-rover-discovery-3-0d-i6-249-ps-hse-awd-auto-electro-gasolina-beige-cat_ma15641mo15791-561b6985-9a58-42b3-945f-9bcdcf7c0c1e",
+   "anio": 2021,
+   "cv": 249,
+   "fecha_pub": null,
+   "provincia": "Madrid",
+   "marca": "Land Rover",
+   "modelo": "Discovery",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:3zlmy74e4qjx",
@@ -17755,7 +17935,7 @@
    "provincia": "Toledo",
    "marca": "Lada",
    "modelo": "Niva",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -17775,7 +17955,7 @@
    "provincia": "Toledo",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-01T18:39:47.369079+00:00"
   },
   {
@@ -20055,7 +20235,7 @@
    "provincia": "Cáceres",
    "marca": "Isuzu",
    "modelo": "D-Max",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T04:09:13.746398+00:00"
   },
   {
@@ -20075,7 +20255,7 @@
    "provincia": "Cáceres",
    "marca": "Isuzu",
    "modelo": "D-Max",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T04:09:13.746398+00:00"
   },
   {
@@ -20095,7 +20275,7 @@
    "provincia": "Cáceres",
    "marca": "Isuzu",
    "modelo": "D-Max",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T04:09:13.746398+00:00"
   },
   {
@@ -20115,7 +20295,7 @@
    "provincia": "Cáceres",
    "marca": "Isuzu",
    "modelo": "D-Max",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T04:09:13.746398+00:00"
   },
   {
@@ -20135,7 +20315,7 @@
    "provincia": "Cáceres",
    "marca": "Isuzu",
    "modelo": "D-Max",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T04:09:13.746398+00:00"
   },
   {
@@ -20155,7 +20335,7 @@
    "provincia": "Cáceres",
    "marca": "Isuzu",
    "modelo": "D-Max",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T04:09:13.746398+00:00"
   },
   {
@@ -20175,7 +20355,7 @@
    "provincia": "Cáceres",
    "marca": "Isuzu",
    "modelo": "D-Max",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T04:09:13.746398+00:00"
   },
   {
@@ -20195,7 +20375,7 @@
    "provincia": "Cáceres",
    "marca": "Isuzu",
    "modelo": "D-Max",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T04:09:13.746398+00:00"
   },
   {
@@ -20215,7 +20395,7 @@
    "provincia": "Cáceres",
    "marca": "Isuzu",
    "modelo": "D-Max",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T04:09:13.746398+00:00"
   },
   {
@@ -20775,7 +20955,7 @@
    "provincia": "Zaragoza",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-04T15:53:04.440001+00:00"
   },
   {
@@ -21095,7 +21275,7 @@
    "provincia": "Huesca",
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-06T18:47:33.693707+00:00"
   },
   {
@@ -21235,7 +21415,7 @@
    "provincia": "Cuenca",
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -21615,7 +21795,7 @@
    "provincia": "Badajoz",
    "marca": "Nissan",
    "modelo": "Navara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -21635,7 +21815,7 @@
    "provincia": "Badajoz",
    "marca": "Nissan",
    "modelo": "Navara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -21675,7 +21855,7 @@
    "provincia": "Badajoz",
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-01T18:39:47.369079+00:00"
   },
   {
@@ -22754,7 +22934,7 @@
    "provincia": "Lleida",
    "marca": "Toyota",
    "modelo": "Hilux",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -22774,7 +22954,7 @@
    "provincia": "Lleida",
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -22814,7 +22994,7 @@
    "provincia": "Lleida",
    "marca": "Nissan",
    "modelo": "Navara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-06T02:08:39.215758+00:00"
   },
   {
@@ -22854,7 +23034,7 @@
    "provincia": "Lleida",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T23:33:25.913580+00:00"
   },
   {
@@ -24854,7 +25034,7 @@
    "provincia": "Córdoba",
    "marca": "Toyota",
    "modelo": "Hilux",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -24874,7 +25054,7 @@
    "provincia": "Córdoba",
    "marca": "Toyota",
    "modelo": "Hilux",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -24894,7 +25074,7 @@
    "provincia": "Córdoba",
    "marca": "Toyota",
    "modelo": "Hilux",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -24914,7 +25094,7 @@
    "provincia": "Córdoba",
    "marca": "Toyota",
    "modelo": "Hilux",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -24954,7 +25134,7 @@
    "provincia": "Córdoba",
    "marca": "Land Rover",
    "modelo": "Freelander",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-29T09:03:45.034568+00:00"
   },
   {
@@ -24994,7 +25174,7 @@
    "provincia": "Córdoba",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-21T16:31:25.449238+00:00"
   },
   {
@@ -25014,7 +25194,7 @@
    "provincia": "Córdoba",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-22T08:59:04.355121+00:00"
   },
   {
@@ -25114,7 +25294,7 @@
    "provincia": "Córdoba",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-02T07:56:23.528845+00:00"
   },
   {
@@ -25134,7 +25314,7 @@
    "provincia": "Córdoba",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-02T07:56:23.528845+00:00"
   },
   {
@@ -25254,7 +25434,7 @@
    "provincia": "Córdoba",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T17:16:24.373399+00:00"
   },
   {
@@ -25294,7 +25474,7 @@
    "provincia": "Córdoba",
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-15T13:23:03.645759+00:00"
   },
   {
@@ -25336,6 +25516,46 @@
    "modelo": "Ranger",
    "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
+  },
+  {
+   "id": "autoscout24:64dd38b8-10e1-4c70-81b4-00eb5826c60f",
+   "fuente": "AutoScout24",
+   "titulo": "Isuzu D-Max Space Cab 4WD Custom 1.9 TDI",
+   "descripcion": "",
+   "precio": 18990.0,
+   "km": 86757,
+   "ciudad": "Brandenburg",
+   "dist_km": 615,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/64dd38b8-10e1-4c70-81b4-00eb5826c60f_4d8236b6-d8d2-4273-baec-d87d00d26bde.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/isuzu-d-max-space-cab-4wd-custom-1-9-tdi-diesel-negro-cat_ma35mo18987-64dd38b8-10e1-4c70-81b4-00eb5826c60f",
+   "anio": 2019,
+   "cv": 163,
+   "fecha_pub": null,
+   "provincia": "Córdoba",
+   "marca": "Isuzu",
+   "modelo": "D-Max",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:648573f5-1d7d-417e-b5d6-165efdb8fc3c",
+   "fuente": "AutoScout24",
+   "titulo": "Toyota Land Cruiser 250 HYBRID 48V GX 5P",
+   "descripcion": "",
+   "precio": 65700.0,
+   "km": 9640,
+   "ciudad": "CORDOBA",
+   "dist_km": 615,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/648573f5-1d7d-417e-b5d6-165efdb8fc3c_55ed6fda-a6df-4742-9be0-8cc08823cf4e.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/toyota-land-cruiser-250-hybrid-48v-gx-5p-diesel-cat_ma70mo2056-648573f5-1d7d-417e-b5d6-165efdb8fc3c",
+   "anio": 2026,
+   "cv": 205,
+   "fecha_pub": null,
+   "provincia": "Córdoba",
+   "marca": "Toyota",
+   "modelo": "Land Cruiser",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:qzmmroq73ozv",
@@ -26354,7 +26574,7 @@
    "provincia": "Valencia",
    "marca": "Suzuki",
    "modelo": "Samurai",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -26374,7 +26594,7 @@
    "provincia": "Valencia",
    "marca": "Nissan",
    "modelo": "Navara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-27T12:59:01.744546+00:00"
   },
   {
@@ -26674,7 +26894,7 @@
    "provincia": "Valencia",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-06T10:16:28.578652+00:00"
   },
   {
@@ -26974,7 +27194,7 @@
    "provincia": "Valencia",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T17:16:24.373399+00:00"
   },
   {
@@ -27054,7 +27274,7 @@
    "provincia": "Valencia",
    "marca": "Jeep",
    "modelo": "Grand Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
   },
   {
@@ -27114,7 +27334,7 @@
    "provincia": "Valencia",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
   },
   {
@@ -27134,7 +27354,7 @@
    "provincia": "Valencia",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -27174,7 +27394,7 @@
    "provincia": "Valencia",
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -27194,7 +27414,7 @@
    "provincia": "Valencia",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -27222,11 +27442,11 @@
    "fuente": "AutoScout24",
    "titulo": "Suzuki Vitara 1.4 129CV GLE Hybrid 4WD",
    "descripcion": "",
-   "precio": 17600.0,
+   "precio": 17000.0,
    "km": 66896,
    "ciudad": "RIBARROJA DEL TURIA",
    "dist_km": 628,
-   "foto": "https://prod.pictures.autoscout24.net/listing-images/fc5161c2-8c8c-4a79-8fd7-b22e448c072a_eda76c8d-d9f8-4055-8f83-840f8cd660d7.jpg/250x188.webp",
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/fc5161c2-8c8c-4a79-8fd7-b22e448c072a_e5d029c1-d28d-47b9-befe-381e55986992.jpg/250x188.webp",
    "url": "https://www.autoscout24.es/anuncios/suzuki-vitara-1-4-129cv-gle-hybrid-4wd-electro-gasolina-blanco-cat_ma68mo2037-fc5161c2-8c8c-4a79-8fd7-b22e448c072a",
    "anio": 2024,
    "cv": 129,
@@ -27234,7 +27454,7 @@
    "provincia": "Valencia",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T03:31:15.022114+00:00"
   },
   {
@@ -27254,7 +27474,7 @@
    "provincia": "Valencia",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T03:31:15.022114+00:00"
   },
   {
@@ -27294,7 +27514,7 @@
    "provincia": "Valencia",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T10:30:53.661542+00:00"
   },
   {
@@ -27316,6 +27536,46 @@
    "modelo": "Jimny",
    "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
+  },
+  {
+   "id": "autoscout24:e219f914-3cb6-42a0-a960-6d10342a9067",
+   "fuente": "AutoScout24",
+   "titulo": "Suzuki Vitara 1.4 129CV S2 Hybrid",
+   "descripcion": "",
+   "precio": 17980.0,
+   "km": 42418,
+   "ciudad": "RIBARROJA DEL TURIA",
+   "dist_km": 628,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/e219f914-3cb6-42a0-a960-6d10342a9067_987d6912-5675-4e09-a958-1b09639e7c91.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/suzuki-vitara-1-4-129cv-s2-hybrid-electro-gasolina-azul-cat_ma68mo2037-e219f914-3cb6-42a0-a960-6d10342a9067",
+   "anio": 2025,
+   "cv": 129,
+   "fecha_pub": null,
+   "provincia": "Valencia",
+   "marca": "Suzuki",
+   "modelo": "Vitara",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:70c54ae7-a977-4fff-8a56-7ecfeb08db86",
+   "fuente": "AutoScout24",
+   "titulo": "Land Rover Defender 110 2.0 Si4 PHEV X-Dynamic SE AWD Aut. 300",
+   "descripcion": "",
+   "precio": 82900.0,
+   "km": 17110,
+   "ciudad": "QUART DE POBLET",
+   "dist_km": 628,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/70c54ae7-a977-4fff-8a56-7ecfeb08db86_4a18197c-1525-4830-9dbc-3c9c04bb7955.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/land-rover-defender-110-2-0-si4-phev-x-dynamic-se-awd-aut-300-electro-gasolina-negro-cat_ma15641mo15794-70c54ae7-a977-4fff-8a56-7ecfeb08db86",
+   "anio": 2026,
+   "cv": 300,
+   "fecha_pub": null,
+   "provincia": "Valencia",
+   "marca": "Land Rover",
+   "modelo": "Defender",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:qzmmrm10pgzv",
@@ -28254,7 +28514,7 @@
    "provincia": "Tarragona",
    "marca": "Toyota",
    "modelo": "Hilux",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -28294,7 +28554,7 @@
    "provincia": "Tarragona",
    "marca": "Suzuki",
    "modelo": "Samurai",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-28T19:32:00.569698+00:00"
   },
   {
@@ -28374,7 +28634,7 @@
    "provincia": "Tarragona",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-30T08:06:04.399006+00:00"
   },
   {
@@ -28434,7 +28694,7 @@
    "provincia": "Tarragona",
    "marca": "Jeep",
    "modelo": "Grand Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T23:33:25.913580+00:00"
   },
   {
@@ -28794,7 +29054,7 @@
    "provincia": "Jaén",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-19T16:54:12.983921+00:00"
   },
   {
@@ -28814,7 +29074,7 @@
    "provincia": "Jaén",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-20T12:48:14.679348+00:00"
   },
   {
@@ -28834,7 +29094,7 @@
    "provincia": "Jaén",
    "marca": "Mitsubishi",
    "modelo": "Montero",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-25T02:39:15.639546+00:00"
   },
   {
@@ -28874,7 +29134,7 @@
    "provincia": "Jaén",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-04T07:00:17.198688+00:00"
   },
   {
@@ -28974,7 +29234,7 @@
    "provincia": "Jaén",
    "marca": "Land Rover",
    "modelo": "Range Rover",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T10:30:53.661542+00:00"
   },
   {
@@ -29016,6 +29276,26 @@
    "modelo": "Montero",
    "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
+  },
+  {
+   "id": "autoscout24:94def035-556b-4d7a-b7eb-f171053889bc",
+   "fuente": "AutoScout24",
+   "titulo": "Toyota Land Cruiser 250 HYBRID 48V GX 5P",
+   "descripcion": "",
+   "precio": 65700.0,
+   "km": 9640,
+   "ciudad": "JAEN",
+   "dist_km": 644,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/94def035-556b-4d7a-b7eb-f171053889bc_1a69ae7a-d1e3-4c0c-ad5d-72617ee2af02.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/toyota-land-cruiser-250-hybrid-48v-gx-5p-diesel-cat_ma70mo2056-94def035-556b-4d7a-b7eb-f171053889bc",
+   "anio": 2026,
+   "cv": 205,
+   "fecha_pub": null,
+   "provincia": "Jaén",
+   "marca": "Toyota",
+   "modelo": "Land Cruiser",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:3zlm32nq98jx",
@@ -30774,7 +31054,7 @@
    "provincia": "Sevilla",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-06T10:16:28.578652+00:00"
   },
   {
@@ -30974,7 +31254,7 @@
    "provincia": "Sevilla",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-11T15:48:44.192079+00:00"
   },
   {
@@ -31014,7 +31294,7 @@
    "provincia": "Sevilla",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-12T07:56:07.072914+00:00"
   },
   {
@@ -31034,7 +31314,7 @@
    "provincia": "Sevilla",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-12T07:56:07.072914+00:00"
   },
   {
@@ -31074,7 +31354,7 @@
    "provincia": "Sevilla",
    "marca": "Jeep",
    "modelo": "Grand Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-13T10:16:05.113166+00:00"
   },
   {
@@ -31254,7 +31534,7 @@
    "provincia": "Sevilla",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
   },
   {
@@ -31274,7 +31554,7 @@
    "provincia": "Sevilla",
    "marca": "Suzuki",
    "modelo": "Samurai",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
   },
   {
@@ -31294,7 +31574,7 @@
    "provincia": "Sevilla",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -31334,7 +31614,7 @@
    "provincia": "Sevilla",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T03:31:15.022114+00:00"
   },
   {
@@ -31354,7 +31634,7 @@
    "provincia": "Sevilla",
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T03:31:15.022114+00:00"
   },
   {
@@ -31374,7 +31654,7 @@
    "provincia": "Sevilla",
    "marca": "Toyota",
    "modelo": "Land Cruiser",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -31394,7 +31674,7 @@
    "provincia": "Sevilla",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T04:09:13.746398+00:00"
   },
   {
@@ -31414,8 +31694,48 @@
    "provincia": "Sevilla",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T04:09:13.746398+00:00"
+  },
+  {
+   "id": "autoscout24:6aaca9d2-da59-4190-9d79-36ab6c26b1d8",
+   "fuente": "AutoScout24",
+   "titulo": "Toyota Land Cruiser 250 HYBRID 48V GX 5P",
+   "descripcion": "",
+   "precio": 65700.0,
+   "km": 9640,
+   "ciudad": "SEVILLA",
+   "dist_km": 664,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/6aaca9d2-da59-4190-9d79-36ab6c26b1d8_1873344f-4fb8-474f-87f4-c9636665662d.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/toyota-land-cruiser-250-hybrid-48v-gx-5p-diesel-cat_ma70mo2056-6aaca9d2-da59-4190-9d79-36ab6c26b1d8",
+   "anio": 2026,
+   "cv": 205,
+   "fecha_pub": null,
+   "provincia": "Sevilla",
+   "marca": "Toyota",
+   "modelo": "Land Cruiser",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:75cefeee-a052-4c8b-ab86-3193dff46cd3",
+   "fuente": "AutoScout24",
+   "titulo": "Mitsubishi Montero 3.2 DID Spirit Auto",
+   "descripcion": "",
+   "precio": 31990.0,
+   "km": 72000,
+   "ciudad": "utrera",
+   "dist_km": 664,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/75cefeee-a052-4c8b-ab86-3193dff46cd3_2e769e42-7b90-4688-8842-2c9e945f11c0.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/mitsubishi-montero-3-2-did-spirit-auto-diesel-blanco-cat_ma50mo15731-75cefeee-a052-4c8b-ab86-3193dff46cd3",
+   "anio": 2017,
+   "cv": 189,
+   "fecha_pub": null,
+   "provincia": "Sevilla",
+   "marca": "Mitsubishi",
+   "modelo": "Montero",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:8z88dlnexdz3",
@@ -34194,7 +34514,7 @@
    "provincia": "Huelva",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-04T07:00:17.198688+00:00"
   },
   {
@@ -34316,6 +34636,26 @@
    "modelo": "Land Cruiser",
    "ultima_vez": "2026-12-17T03:31:15.022114+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
+  },
+  {
+   "id": "autoscout24:b78a255d-6ebb-4766-8558-d966df9167e7",
+   "fuente": "AutoScout24",
+   "titulo": "Toyota Land Cruiser 250 HYBRID 48V GX 5P",
+   "descripcion": "",
+   "precio": 65700.0,
+   "km": 9640,
+   "ciudad": "HUELVA",
+   "dist_km": 685,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/b78a255d-6ebb-4766-8558-d966df9167e7_d978dcfd-eb2e-41a1-afd3-e8846f939ac1.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/toyota-land-cruiser-250-hybrid-48v-gx-5p-diesel-cat_ma70mo2056-b78a255d-6ebb-4766-8558-d966df9167e7",
+   "anio": 2026,
+   "cv": 205,
+   "fecha_pub": null,
+   "provincia": "Huelva",
+   "marca": "Toyota",
+   "modelo": "Land Cruiser",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:vjre5q37rlzk",
@@ -35554,7 +35894,7 @@
    "provincia": "Barcelona",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -35574,7 +35914,7 @@
    "provincia": "Barcelona",
    "marca": "Land Rover",
    "modelo": "Freelander",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -35594,7 +35934,7 @@
    "provincia": "Barcelona",
    "marca": "Suzuki",
    "modelo": "Samurai",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -35614,7 +35954,7 @@
    "provincia": "Barcelona",
    "marca": "Mitsubishi",
    "modelo": "Pajero",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -35634,7 +35974,7 @@
    "provincia": "Barcelona",
    "marca": "Suzuki",
    "modelo": "Samurai",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-31T01:50:21.476772+00:00"
   },
   {
@@ -35674,7 +36014,7 @@
    "provincia": "Barcelona",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-19T07:54:47.377677+00:00"
   },
   {
@@ -35694,7 +36034,7 @@
    "provincia": "Barcelona",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-19T16:54:12.983921+00:00"
   },
   {
@@ -35714,7 +36054,7 @@
    "provincia": "Barcelona",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-19T16:54:12.983921+00:00"
   },
   {
@@ -35734,7 +36074,7 @@
    "provincia": "Barcelona",
    "marca": "Lada",
    "modelo": "Niva",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-19T16:54:12.983921+00:00"
   },
   {
@@ -35754,7 +36094,7 @@
    "provincia": "Barcelona",
    "marca": "Lada",
    "modelo": "Niva",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-19T16:54:12.983921+00:00"
   },
   {
@@ -35814,7 +36154,7 @@
    "provincia": "Barcelona",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-23T22:47:02.412817+00:00"
   },
   {
@@ -35834,7 +36174,7 @@
    "provincia": "Barcelona",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-24T18:17:51.847980+00:00"
   },
   {
@@ -35954,7 +36294,7 @@
    "provincia": "Barcelona",
    "marca": "Jeep",
    "modelo": "Grand Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-01T10:00:58.418329+00:00"
   },
   {
@@ -36034,7 +36374,7 @@
    "provincia": "Barcelona",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-04T07:00:17.198688+00:00"
   },
   {
@@ -36254,7 +36594,7 @@
    "provincia": "Barcelona",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-06T10:16:28.578652+00:00"
   },
   {
@@ -36294,7 +36634,7 @@
    "provincia": "Barcelona",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-07T22:47:54.644450+00:00"
   },
   {
@@ -36374,7 +36714,7 @@
    "provincia": "Barcelona",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-08T19:57:14.326223+00:00"
   },
   {
@@ -36494,7 +36834,7 @@
    "provincia": "Barcelona",
    "marca": "Jeep",
    "modelo": "Grand Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-11T00:42:50.482943+00:00"
   },
   {
@@ -36614,7 +36954,7 @@
    "provincia": "Barcelona",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-12T23:32:08.697265+00:00"
   },
   {
@@ -36654,7 +36994,7 @@
    "provincia": "Barcelona",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-12T23:32:08.697265+00:00"
   },
   {
@@ -36694,7 +37034,7 @@
    "provincia": "Barcelona",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T02:03:47.863187+00:00"
   },
   {
@@ -36714,7 +37054,7 @@
    "provincia": "Barcelona",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T02:03:47.863187+00:00"
   },
   {
@@ -36754,7 +37094,7 @@
    "provincia": "Barcelona",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T17:16:24.373399+00:00"
   },
   {
@@ -36794,7 +37134,7 @@
    "provincia": "Barcelona",
    "marca": "Mitsubishi",
    "modelo": "Montero",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T17:16:24.373399+00:00"
   },
   {
@@ -36874,7 +37214,7 @@
    "provincia": "Barcelona",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-15T13:23:03.645759+00:00"
   },
   {
@@ -36954,7 +37294,7 @@
    "provincia": "Barcelona",
    "marca": "Suzuki",
    "modelo": "Jimny",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
   },
   {
@@ -36974,7 +37314,7 @@
    "provincia": "Barcelona",
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
   },
   {
@@ -37034,7 +37374,7 @@
    "provincia": "Barcelona",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T03:31:15.022114+00:00"
   },
   {
@@ -37054,7 +37394,7 @@
    "provincia": "Barcelona",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T10:30:53.661542+00:00"
   },
   {
@@ -37074,7 +37414,7 @@
    "provincia": "Barcelona",
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -37094,7 +37434,7 @@
    "provincia": "Barcelona",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T20:51:43.802933+00:00"
   },
   {
@@ -37156,6 +37496,26 @@
    "modelo": "Vitara",
    "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
+  },
+  {
+   "id": "autoscout24:a5c04d5c-49d9-43b9-ba83-5b25d87389fe",
+   "fuente": "AutoScout24",
+   "titulo": "Suzuki Vitara 1.6 GLE",
+   "descripcion": "",
+   "precio": 12547.0,
+   "km": 144820,
+   "ciudad": "SANT ANDREU",
+   "dist_km": 694,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/a5c04d5c-49d9-43b9-ba83-5b25d87389fe_3c1f8309-ac96-435f-bbbe-96a53ddb1f5f.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/suzuki-vitara-1-6-gle-gasolina-rojo-cat_ma68mo2037-a5c04d5c-49d9-43b9-ba83-5b25d87389fe",
+   "anio": 2018,
+   "cv": 120,
+   "fecha_pub": null,
+   "provincia": "Barcelona",
+   "marca": "Suzuki",
+   "modelo": "Vitara",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:8j38qe0v41z9",
@@ -38913,7 +39273,7 @@
    "provincia": "Granada",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-11T17:41:07.443299+00:00"
   },
   {
@@ -39035,6 +39395,46 @@
    "modelo": "Rexton",
    "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
+  },
+  {
+   "id": "autoscout24:c45b54fa-d02e-4275-8d99-c5f89a461c33",
+   "fuente": "AutoScout24",
+   "titulo": "Toyota Land Cruiser 250 HYBRID 48V GX 5P",
+   "descripcion": "",
+   "precio": 65700.0,
+   "km": 9640,
+   "ciudad": "GRANADA",
+   "dist_km": 713,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/c45b54fa-d02e-4275-8d99-c5f89a461c33_296aaf4a-835f-46ab-82a4-5919c8ed4724.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/toyota-land-cruiser-250-hybrid-48v-gx-5p-diesel-cat_ma70mo2056-c45b54fa-d02e-4275-8d99-c5f89a461c33",
+   "anio": 2026,
+   "cv": 205,
+   "fecha_pub": null,
+   "provincia": "Granada",
+   "marca": "Toyota",
+   "modelo": "Land Cruiser",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:597309ac-be79-4055-98bd-7fefafd51d1c",
+   "fuente": "AutoScout24",
+   "titulo": "Jeep Wrangler 2.2 CRD Sahara 8ATX E6D",
+   "descripcion": "",
+   "precio": 42990.0,
+   "km": 76978,
+   "ciudad": "SANTA FE",
+   "dist_km": 713,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/597309ac-be79-4055-98bd-7fefafd51d1c_03de3501-3a74-46b0-b815-d5e9b0ce465e.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/jeep-wrangler-2-2-crd-sahara-8atx-e6d-diesel-negro-cat_ma38mo1807-597309ac-be79-4055-98bd-7fefafd51d1c",
+   "anio": 2019,
+   "cv": 200,
+   "fecha_pub": null,
+   "provincia": "Granada",
+   "marca": "Jeep",
+   "modelo": "Wrangler",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:9jdwl1gnwn6k",
@@ -39732,7 +40132,7 @@
    "provincia": "Alicante",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -39752,7 +40152,7 @@
    "provincia": "Murcia",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -39772,7 +40172,7 @@
    "provincia": "Alicante",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-28T14:11:40.474454+00:00"
   },
   {
@@ -39892,7 +40292,7 @@
    "provincia": "Alicante",
    "marca": "Jeep",
    "modelo": "Grand Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-03T09:40:03.092710+00:00"
   },
   {
@@ -39912,7 +40312,7 @@
    "provincia": "Alicante",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-03T09:40:03.092710+00:00"
   },
   {
@@ -40092,7 +40492,7 @@
    "provincia": "Murcia",
    "marca": "Nissan",
    "modelo": "Patrol",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-11T15:48:44.192079+00:00"
   },
   {
@@ -40312,7 +40712,7 @@
    "provincia": "Alicante",
    "marca": "Land Rover",
    "modelo": "Range Rover",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-15T13:23:03.645759+00:00"
   },
   {
@@ -40372,7 +40772,7 @@
    "provincia": "Alicante",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
   },
   {
@@ -40392,7 +40792,7 @@
    "provincia": "Alicante",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -40432,7 +40832,7 @@
    "provincia": "Alicante",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T10:30:53.661542+00:00"
   },
   {
@@ -41012,7 +41412,7 @@
    "provincia": "Girona",
    "marca": "Lada",
    "modelo": "Niva",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-26T12:52:37.285907+00:00"
   },
   {
@@ -41032,7 +41432,7 @@
    "provincia": "Girona",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-28T14:11:40.474454+00:00"
   },
   {
@@ -41052,7 +41452,7 @@
    "provincia": "Girona",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-29T09:03:45.034568+00:00"
   },
   {
@@ -41092,7 +41492,7 @@
    "provincia": "Girona",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-17T19:48:03.952695+00:00"
   },
   {
@@ -41172,7 +41572,7 @@
    "provincia": "Girona",
    "marca": "Suzuki",
    "modelo": "Samurai",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-02T07:56:23.528845+00:00"
   },
   {
@@ -41192,7 +41592,7 @@
    "provincia": "Girona",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-02T07:56:23.528845+00:00"
   },
   {
@@ -41212,7 +41612,7 @@
    "provincia": "Girona",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-03T09:40:03.092710+00:00"
   },
   {
@@ -42512,7 +42912,7 @@
    "provincia": "Málaga",
    "marca": "Nissan",
    "modelo": "Navara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -42532,7 +42932,7 @@
    "provincia": "Málaga",
    "marca": "Land Rover",
    "modelo": "Freelander",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -42552,7 +42952,7 @@
    "provincia": "Málaga",
    "marca": "Land Rover",
    "modelo": "Freelander",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -42572,7 +42972,7 @@
    "provincia": "Málaga",
    "marca": "Lada",
    "modelo": "Niva",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -42592,7 +42992,7 @@
    "provincia": "Málaga",
    "marca": "Mitsubishi",
    "modelo": "Pajero",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-09T20:09:07.582720+00:00"
   },
   {
@@ -42612,7 +43012,7 @@
    "provincia": "Málaga",
    "marca": "Mitsubishi",
    "modelo": "Pajero",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-09T20:09:07.582720+00:00"
   },
   {
@@ -42652,7 +43052,7 @@
    "provincia": "Málaga",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-22T22:12:55.408997+00:00"
   },
   {
@@ -42712,7 +43112,7 @@
    "provincia": "Málaga",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-26T12:18:42.806126+00:00"
   },
   {
@@ -42752,7 +43152,7 @@
    "provincia": "Málaga",
    "marca": "Land Rover",
    "modelo": "Freelander",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-27T13:17:22.763609+00:00"
   },
   {
@@ -42772,7 +43172,7 @@
    "provincia": "Málaga",
    "marca": "Land Rover",
    "modelo": "Freelander",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-27T13:17:22.763609+00:00"
   },
   {
@@ -42792,7 +43192,7 @@
    "provincia": "Málaga",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-27T22:10:38.244316+00:00"
   },
   {
@@ -42852,7 +43252,7 @@
    "provincia": "Málaga",
    "marca": "Land Rover",
    "modelo": "Discovery",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-30T21:20:11.048677+00:00"
   },
   {
@@ -42912,7 +43312,7 @@
    "provincia": "Málaga",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-03T09:40:03.092710+00:00"
   },
   {
@@ -42932,7 +43332,7 @@
    "provincia": "Málaga",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-03T09:40:03.092710+00:00"
   },
   {
@@ -43124,7 +43524,7 @@
    "km": 72000,
    "ciudad": "MALAGA",
    "dist_km": 748,
-   "foto": "https://prod.pictures.autoscout24.net/listing-images/4a200460-ff89-481a-b133-71b007799728_541fa61f-d0ae-43f8-8762-17aebdecd745.jpg/250x188.webp",
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/4a200460-ff89-481a-b133-71b007799728_fd13f982-4965-4bb0-bdc6-d90265ba5d88.jpg/250x188.webp",
    "url": "https://www.autoscout24.es/anuncios/mitsubishi-montero-3-2-did-spirit-auto-diesel-blanco-cat_ma50mo15731-4a200460-ff89-481a-b133-71b007799728",
    "anio": 2017,
    "cv": 189,
@@ -43132,7 +43532,7 @@
    "provincia": "Málaga",
    "marca": "Mitsubishi",
    "modelo": "Montero",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-04T15:53:04.440001+00:00"
   },
   {
@@ -43652,7 +44052,7 @@
    "provincia": "Málaga",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T17:16:24.373399+00:00"
   },
   {
@@ -43772,7 +44172,7 @@
    "provincia": "Málaga",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-15T13:23:03.645759+00:00"
   },
   {
@@ -43932,7 +44332,7 @@
    "provincia": "Málaga",
    "marca": "Land Rover",
    "modelo": "Range Rover",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
   },
   {
@@ -43952,7 +44352,7 @@
    "provincia": "Málaga",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -43972,7 +44372,7 @@
    "provincia": "Málaga",
    "marca": "Jeep",
    "modelo": "Grand Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T20:51:43.802933+00:00"
   },
   {
@@ -43992,7 +44392,7 @@
    "provincia": "Málaga",
    "marca": "Toyota",
    "modelo": "Land Cruiser",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
   },
   {
@@ -44012,7 +44412,7 @@
    "provincia": "Málaga",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
   },
   {
@@ -44032,7 +44432,7 @@
    "provincia": "Málaga",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
   },
   {
@@ -44052,8 +44452,128 @@
    "provincia": "Málaga",
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
+  },
+  {
+   "id": "autoscout24:e09bd3b8-5077-4366-9871-8307b68cefef",
+   "fuente": "AutoScout24",
+   "titulo": "Isuzu D-Max Double Cab 4WD Autm. 2.2l V-Cross",
+   "descripcion": "",
+   "precio": 53950.0,
+   "km": 15,
+   "ciudad": "Bröckel",
+   "dist_km": 748,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/e09bd3b8-5077-4366-9871-8307b68cefef_4ad16a5f-a8d9-4d36-8f39-d80e6f191dea.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/isuzu-d-max-double-cab-4wd-autm-2-2l-v-cross-diesel-verde-cat_ma35mo18987-e09bd3b8-5077-4366-9871-8307b68cefef",
+   "anio": null,
+   "cv": 163,
+   "fecha_pub": null,
+   "provincia": "Málaga",
+   "marca": "Isuzu",
+   "modelo": "D-Max",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:2675c2ea-b188-43c8-9bc1-3b6bd7270903",
+   "fuente": "AutoScout24",
+   "titulo": "Jeep Grand Cherokee 3.0 Multijet Trailhawk Aut. 184kW",
+   "descripcion": "",
+   "precio": 25900.0,
+   "km": 139000,
+   "ciudad": "MALAGA",
+   "dist_km": 748,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/2675c2ea-b188-43c8-9bc1-3b6bd7270903_8b933d53-64ab-4f98-b883-16cbf4ce5440.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/jeep-grand-cherokee-3-0-multijet-trailhawk-aut-184kw-diesel-gris-cat_ma38mo1806-2675c2ea-b188-43c8-9bc1-3b6bd7270903",
+   "anio": 2018,
+   "cv": 250,
+   "fecha_pub": null,
+   "provincia": "Málaga",
+   "marca": "Jeep",
+   "modelo": "Grand Cherokee",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:be3490ff-7ded-4f9c-8a4b-97e6802b9413",
+   "fuente": "AutoScout24",
+   "titulo": "Toyota Land Cruiser 250 HYBRID 48V GX 5P",
+   "descripcion": "",
+   "precio": 65700.0,
+   "km": 9640,
+   "ciudad": "MALAGA",
+   "dist_km": 748,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/be3490ff-7ded-4f9c-8a4b-97e6802b9413_da07b553-18b5-429f-ba61-1571e35068d9.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/toyota-land-cruiser-250-hybrid-48v-gx-5p-diesel-cat_ma70mo2056-be3490ff-7ded-4f9c-8a4b-97e6802b9413",
+   "anio": 2026,
+   "cv": 205,
+   "fecha_pub": null,
+   "provincia": "Málaga",
+   "marca": "Toyota",
+   "modelo": "Land Cruiser",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:18769691-c9ec-4802-a74c-0ba6d841f265",
+   "fuente": "AutoScout24",
+   "titulo": "Toyota Land Cruiser 250 Hibrido GX Aut. 5p",
+   "descripcion": "",
+   "precio": 75900.0,
+   "km": 10,
+   "ciudad": "MARBELLA",
+   "dist_km": 748,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/18769691-c9ec-4802-a74c-0ba6d841f265_1908f563-1448-4fe9-8d19-8d35c1933d0d.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/toyota-land-cruiser-250-hibrido-gx-aut-5p-diesel-marron-cat_ma70mo2056-18769691-c9ec-4802-a74c-0ba6d841f265",
+   "anio": 2026,
+   "cv": 207,
+   "fecha_pub": null,
+   "provincia": "Málaga",
+   "marca": "Toyota",
+   "modelo": "Land Cruiser",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:a80ea105-7a28-4555-9cff-b1ba2bae7703",
+   "fuente": "AutoScout24",
+   "titulo": "Toyota Land Cruiser 250 Hibrido VXL Aut.",
+   "descripcion": "",
+   "precio": 99900.0,
+   "km": 300,
+   "ciudad": "MARBELLA",
+   "dist_km": 748,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/a80ea105-7a28-4555-9cff-b1ba2bae7703_368f484c-0210-4d24-97e8-8ad5464f2023.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/toyota-land-cruiser-250-hibrido-vxl-aut-diesel-gris-cat_ma70mo2056-a80ea105-7a28-4555-9cff-b1ba2bae7703",
+   "anio": 2026,
+   "cv": 207,
+   "fecha_pub": null,
+   "provincia": "Málaga",
+   "marca": "Toyota",
+   "modelo": "Land Cruiser",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:d78520f3-a112-4f00-b0f0-e3d9db21b5d3",
+   "fuente": "AutoScout24",
+   "titulo": "Land Rover Defender 110 4.4 V8 MHEV Octa AWD Aut. 635",
+   "descripcion": "",
+   "precio": 209900.0,
+   "km": 50,
+   "ciudad": "MARBELLA",
+   "dist_km": 748,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/d78520f3-a112-4f00-b0f0-e3d9db21b5d3_51c56c5d-e1f5-44f5-8b74-76009e816fcd.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/land-rover-defender-110-4-4-v8-mhev-octa-awd-aut-635-gasolina-gris-cat_ma15641mo15794-d78520f3-a112-4f00-b0f0-e3d9db21b5d3",
+   "anio": 2026,
+   "cv": 635,
+   "fecha_pub": null,
+   "provincia": "Málaga",
+   "marca": "Land Rover",
+   "modelo": "Defender",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:8z88771xnlz3",
@@ -45132,7 +45652,7 @@
    "provincia": "Cádiz",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-27T06:58:45.489694+00:00"
   },
   {
@@ -45172,7 +45692,7 @@
    "provincia": "Cádiz",
    "marca": "Suzuki",
    "modelo": "Grand Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-27T13:17:22.763609+00:00"
   },
   {
@@ -45274,6 +45794,26 @@
    "modelo": "Land Cruiser",
    "ultima_vez": "2026-12-17T03:31:15.022114+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
+  },
+  {
+   "id": "autoscout24:5973593b-777c-4999-85a6-07461b2a544e",
+   "fuente": "AutoScout24",
+   "titulo": "Toyota Land Cruiser 250 HYBRID 48V GX 5P",
+   "descripcion": "",
+   "precio": 65700.0,
+   "km": 9640,
+   "ciudad": "Jerez de la Frontera",
+   "dist_km": 761,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/5973593b-777c-4999-85a6-07461b2a544e_edcf4c11-cb94-48b3-be40-e2833029b2d2.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/toyota-land-cruiser-250-hybrid-48v-gx-5p-diesel-cat_ma70mo2056-5973593b-777c-4999-85a6-07461b2a544e",
+   "anio": 2026,
+   "cv": 205,
+   "fecha_pub": null,
+   "provincia": "Cádiz",
+   "marca": "Toyota",
+   "modelo": "Land Cruiser",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:8j3838rw18z9",
@@ -46830,7 +47370,7 @@
    "provincia": "Almería",
    "marca": "Lada",
    "modelo": "Niva",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -46932,6 +47472,26 @@
    "modelo": "Cherokee",
    "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
+  },
+  {
+   "id": "autoscout24:0254031b-4ad1-4f62-972c-841bdeff2540",
+   "fuente": "AutoScout24",
+   "titulo": "Toyota Land Cruiser 250 HYBRID 48V GX 5P",
+   "descripcion": "",
+   "precio": 65700.0,
+   "km": 9640,
+   "ciudad": "HUERCAL DE ALMERIA",
+   "dist_km": 780,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/0254031b-4ad1-4f62-972c-841bdeff2540_573d1e4d-6882-4eb5-a033-a6f31a40d205.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/toyota-land-cruiser-250-hybrid-48v-gx-5p-diesel-cat_ma70mo2056-0254031b-4ad1-4f62-972c-841bdeff2540",
+   "anio": 2026,
+   "cv": 205,
+   "fecha_pub": null,
+   "provincia": "Almería",
+   "marca": "Toyota",
+   "modelo": "Land Cruiser",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   },
   {
    "id": "wallapop:xzogek0op4j9",
@@ -48430,7 +48990,7 @@
    "provincia": "Baleares",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -48450,7 +49010,7 @@
    "provincia": "Baleares",
    "marca": "Land Rover",
    "modelo": "Freelander",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -48470,7 +49030,7 @@
    "provincia": "Baleares",
    "marca": "Land Rover",
    "modelo": "Freelander",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -48490,7 +49050,7 @@
    "provincia": "Baleares",
    "marca": "Nissan",
    "modelo": "Terrano",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -48530,7 +49090,7 @@
    "provincia": "Baleares",
    "marca": "Mitsubishi",
    "modelo": "L200",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-13T01:28:07.932177+00:00"
   },
   {
@@ -48630,7 +49190,7 @@
    "provincia": "Baleares",
    "marca": "Suzuki",
    "modelo": "Samurai",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-04T07:00:17.198688+00:00"
   },
   {
@@ -48650,7 +49210,7 @@
    "provincia": "Baleares",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-05T21:00:12.765560+00:00"
   },
   {
@@ -48890,7 +49450,7 @@
    "provincia": "Baleares",
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-11T15:48:44.192079+00:00"
   },
   {
@@ -48910,7 +49470,7 @@
    "provincia": "Baleares",
    "marca": "Jeep",
    "modelo": "Cherokee",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-13T10:16:05.113166+00:00"
   },
   {
@@ -48930,7 +49490,7 @@
    "provincia": "Baleares",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T17:16:24.373399+00:00"
   },
   {
@@ -48950,7 +49510,7 @@
    "provincia": "Baleares",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T06:41:42.169482+00:00"
   },
   {
@@ -48970,7 +49530,7 @@
    "provincia": "Baleares",
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -48990,7 +49550,7 @@
    "provincia": "Baleares",
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -49010,7 +49570,7 @@
    "provincia": "Baleares",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -49030,7 +49590,7 @@
    "provincia": "Baleares",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -49050,7 +49610,7 @@
    "provincia": "Baleares",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -49070,7 +49630,7 @@
    "provincia": "Baleares",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -49590,7 +50150,7 @@
    "provincia": "Melilla",
    "marca": "Isuzu",
    "modelo": "Trooper",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -49730,7 +50290,7 @@
    "provincia": "Melilla",
    "marca": "Toyota",
    "modelo": "Land Cruiser",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
   },
   {
@@ -50030,7 +50590,7 @@
    "provincia": "Las Palmas",
    "marca": "Toyota",
    "modelo": "Hilux",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -50070,7 +50630,7 @@
    "provincia": "Las Palmas",
    "marca": "Ford",
    "modelo": "Ranger",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-08T19:57:14.326223+00:00"
   },
   {
@@ -50090,7 +50650,7 @@
    "provincia": "Las Palmas",
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-14T17:16:24.373399+00:00"
   },
   {
@@ -50450,7 +51010,7 @@
    "provincia": null,
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -50470,7 +51030,7 @@
    "provincia": null,
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -50490,7 +51050,7 @@
    "provincia": null,
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -50530,7 +51090,7 @@
    "provincia": null,
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-20T11:13:14.546699+00:00"
   },
   {
@@ -50590,7 +51150,7 @@
    "provincia": null,
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-10-29T16:03:41.859029+00:00"
   },
   {
@@ -50610,7 +51170,7 @@
    "provincia": null,
    "marca": "Land Rover",
    "modelo": "Freelander",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-04T21:31:41.630873+00:00"
   },
   {
@@ -50630,7 +51190,7 @@
    "provincia": null,
    "marca": "Isuzu",
    "modelo": "Trooper",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-10T02:42:26.071920+00:00"
   },
   {
@@ -50670,7 +51230,7 @@
    "provincia": null,
    "marca": "Isuzu",
    "modelo": "Trooper",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-15T11:29:02.404616+00:00"
   },
   {
@@ -50690,7 +51250,7 @@
    "provincia": null,
    "marca": "Isuzu",
    "modelo": "Trooper",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-16T19:50:58.538587+00:00"
   },
   {
@@ -50810,7 +51370,7 @@
    "provincia": null,
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-11-26T21:46:18.590678+00:00"
   },
   {
@@ -50850,7 +51410,7 @@
    "provincia": null,
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-04T07:00:17.198688+00:00"
   },
   {
@@ -51750,7 +52310,7 @@
    "provincia": null,
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-12T23:32:08.697265+00:00"
   },
   {
@@ -51770,7 +52330,7 @@
    "provincia": null,
    "marca": "Daihatsu",
    "modelo": "Feroza",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-12T23:32:08.697265+00:00"
   },
   {
@@ -51950,7 +52510,7 @@
    "provincia": null,
    "marca": "Isuzu",
    "modelo": "D-Max",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-15T13:23:03.645759+00:00"
   },
   {
@@ -52230,7 +52790,7 @@
    "provincia": null,
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -52250,7 +52810,7 @@
    "provincia": "Murcia",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-16T17:35:24.817226+00:00"
   },
   {
@@ -52310,7 +52870,7 @@
    "provincia": "Alicante",
    "marca": "Suzuki",
    "modelo": "Vitara",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T03:31:15.022114+00:00"
   },
   {
@@ -52330,7 +52890,7 @@
    "provincia": null,
    "marca": "Jeep",
    "modelo": "Wrangler",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T10:30:53.661542+00:00"
   },
   {
@@ -52390,7 +52950,7 @@
    "provincia": null,
    "marca": "Toyota",
    "modelo": "Land Cruiser",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -52410,7 +52970,7 @@
    "provincia": null,
    "marca": "Toyota",
    "modelo": "Land Cruiser",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -52450,7 +53010,7 @@
    "provincia": null,
    "marca": "Land Rover",
    "modelo": "Defender",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -52470,7 +53030,7 @@
    "provincia": null,
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -52490,7 +53050,7 @@
    "provincia": null,
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -52510,7 +53070,7 @@
    "provincia": null,
    "marca": "Land Rover",
    "modelo": "Otro",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-17T16:55:17.538781+00:00"
   },
   {
@@ -52530,8 +53090,88 @@
    "provincia": null,
    "marca": "Isuzu",
    "modelo": "D-Max",
-   "ultima_vez": "2026-12-18T10:29:40.582170+00:00",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
    "primera_vez": "2026-12-18T10:29:40.582170+00:00"
+  },
+  {
+   "id": "autoscout24:9be7fded-b87e-476f-b05e-84c5f0e614a0",
+   "fuente": "AutoScout24",
+   "titulo": "Isuzu D-Max 1.9 Turbo D 4WD LSX - GARANTIE 12 MOIS",
+   "descripcion": "",
+   "precio": 31990.0,
+   "km": 77361,
+   "ciudad": "Wavre",
+   "dist_km": null,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/9be7fded-b87e-476f-b05e-84c5f0e614a0_7e3bb40c-2937-4c42-8c27-33fd051db014.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/isuzu-d-max-1-9-turbo-d-4wd-lsx-garantie-12-mois-diesel-azul-cat_ma35mo18987-9be7fded-b87e-476f-b05e-84c5f0e614a0",
+   "anio": 2022,
+   "cv": 163,
+   "fecha_pub": null,
+   "provincia": null,
+   "marca": "Isuzu",
+   "modelo": "D-Max",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:31e3dda5-f472-4678-a3c2-8a854bb58c8b",
+   "fuente": "AutoScout24",
+   "titulo": "Isuzu D-Max V-CROSS D-Max Double Cab 4WD Autm. 2.2",
+   "descripcion": "",
+   "precio": 53500.0,
+   "km": 2900,
+   "ciudad": "Wackersberg",
+   "dist_km": null,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/31e3dda5-f472-4678-a3c2-8a854bb58c8b_08871bf4-17cc-4583-8a56-9c142693956b.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/isuzu-d-max-v-cross-d-max-double-cab-4wd-autm-2-2-diesel-azul-cat_ma35mo18987-31e3dda5-f472-4678-a3c2-8a854bb58c8b",
+   "anio": 2026,
+   "cv": 163,
+   "fecha_pub": null,
+   "provincia": null,
+   "marca": "Isuzu",
+   "modelo": "D-Max",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:4e8fa229-b40c-4dfe-bcf9-50064f5b381e",
+   "fuente": "AutoScout24",
+   "titulo": "Isuzu D-Max 4x4 Double Cab Autm. Custom",
+   "descripcion": "",
+   "precio": 15500.0,
+   "km": 118800,
+   "ciudad": "Burg-Reuland",
+   "dist_km": null,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/4e8fa229-b40c-4dfe-bcf9-50064f5b381e_495daaf6-8a35-48f1-bae7-65914bd25650.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/isuzu-d-max-4x4-double-cab-autm-custom-diesel-cat_ma35mo18987-4e8fa229-b40c-4dfe-bcf9-50064f5b381e",
+   "anio": 2014,
+   "cv": 163,
+   "fecha_pub": null,
+   "provincia": null,
+   "marca": "Isuzu",
+   "modelo": "D-Max",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
+  },
+  {
+   "id": "autoscout24:5eed75f8-d6b4-4e80-8c8f-bcbd1334965f",
+   "fuente": "AutoScout24",
+   "titulo": "Isuzu D-Max N60 CREW CAB 1.9 164 CH 4X4 BVA F",
+   "descripcion": "",
+   "precio": 50998.0,
+   "km": 6493,
+   "ciudad": "Saint-Fons",
+   "dist_km": null,
+   "foto": "https://prod.pictures.autoscout24.net/listing-images/5eed75f8-d6b4-4e80-8c8f-bcbd1334965f_84fff16a-c0df-4d24-86e2-6ab59f7ae9d5.jpg/250x188.webp",
+   "url": "https://www.autoscout24.es/anuncios/isuzu-d-max-n60-crew-cab-1-9-164-ch-4x4-bva-f-diesel-negro-cat_ma35mo18987-5eed75f8-d6b4-4e80-8c8f-bcbd1334965f",
+   "anio": 2024,
+   "cv": 165,
+   "fecha_pub": null,
+   "provincia": null,
+   "marca": "Isuzu",
+   "modelo": "D-Max",
+   "ultima_vez": "2026-12-18T16:26:36.551392+00:00",
+   "primera_vez": "2026-12-18T16:26:36.551392+00:00"
   }
  ]
 }
